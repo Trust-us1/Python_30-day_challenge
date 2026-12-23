@@ -1,3 +1,27 @@
+"""
+Day 13 - Challenge 2: Data Team Export
+
+Scenario:
+HR shared a staff list. The data manager wants a separate CSV file
+containing only the people in the Data department, with the same
+columns, so they can upload it to another system.
+
+Input (staff.csv):
+name,department
+Ada,Data
+Bola,Sales
+Chidi,Data
+Dayo,HR
+
+Expected terminal output:
+Wrote 2 rows to data_team.csv
+
+Expected data_team.csv:
+name,department
+Ada,Data
+Chidi,Data
+"""
+
 import csv
 
 # Block 1: READ the staff list and keep only the Data department
