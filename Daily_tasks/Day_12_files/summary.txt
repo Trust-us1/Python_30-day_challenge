@@ -1,0 +1,2 @@
+Total sales: 106000
+Length of sales: 4
