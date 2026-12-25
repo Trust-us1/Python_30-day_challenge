@@ -1,0 +1,14 @@
+[
+    {
+        "customer": "Ada",
+        "amount": 2500
+    },
+    {
+        "customer": "Bola",
+        "amount": 4000
+    },
+    {
+        "customer": "Chidi",
+        "amount": 1500
+    }
+]
